@@ -26,7 +26,6 @@ yarn-error.log*
 
 # local env files
 .env
-.env
 
 # vercel
 .vercel
@@ -53,17 +52,4 @@ dist/
 **/src-tauri/target/
 **/src-tauri/gen/
 
-# expo
-.expo/
-web-build/
-expo-env.d.ts
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-*.orig.*
-.metro-health-check*
-apps/mobile/.gitignore
-apps/mobile/android/
-apps/mobile/ios/
+.pnpm-store

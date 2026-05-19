@@ -19,7 +19,7 @@
 		"test:coverage": "vp test --run --coverage"
 	},
 	"dependencies": {
-		"i18next": "26.0.9"
+		"i18next": "26.2.0"
 	},
 	"devDependencies": {
 		"@my-monorepo/tsconfig": "workspace:*"

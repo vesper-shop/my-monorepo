@@ -18,7 +18,6 @@ The toolchain used here is sourced from the [VoidZero](https://voidzero.dev/abou
 - [x] Set up CI/CD pipeline
 - [x] Add authentication package
 - [x] Add database package
-- [x] Add ui-native package (React Native Reusables + NativeWind)
 - etc.
 
 ## References
