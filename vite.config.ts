@@ -15,12 +15,20 @@ export default defineConfig({
 			"react-hooks/rules-of-hooks": "error",
 			"react-hooks/exhaustive-deps": "warn",
 		},
-		ignorePatterns: ["node_modules", "dist", "build", ".next", "*.gen.ts", "*.gen.js"],
+		ignorePatterns: [
+			"node_modules",
+			"dist",
+			"build",
+			".next",
+			"**/generated/**",
+			"*.gen.ts",
+			"*.gen.js",
+		],
 	},
 	fmt: {
 		useTabs: true,
 		singleQuote: false,
 		experimentalSortPackageJson: false,
-		ignorePatterns: ["**/routeTree.gen.ts", "**/dist/**"],
+		ignorePatterns: ["**/generated/**", "**/routeTree.gen.ts", "**/dist/**"],
 	},
 });

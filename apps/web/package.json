@@ -4,9 +4,9 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"dev": "vite dev",
-		"build": "vite build",
-		"check": "vp check && tsgo --noEmit",
+		"dev": "vp dev",
+		"build": "vp build",
+		"check": "vp check",
 		"lint": "vp lint",
 		"lint:fix": "vp lint --fix",
 		"format": "vp fmt",
@@ -20,11 +20,11 @@
 		"@my-monorepo/i18n": "workspace:*",
 		"@my-monorepo/ui": "workspace:*",
 		"@my-monorepo/utils": "workspace:*",
-		"@tanstack/react-query": "5.100.11",
-		"@tanstack/react-router": "1.170.4",
-		"@tanstack/react-start": "1.168.6",
-		"@trpc/client": "11.17.0",
-		"@trpc/tanstack-react-query": "11.17.0"
+		"@tanstack/react-query": "5.101.4",
+		"@tanstack/react-router": "1.170.31",
+		"@tanstack/react-start": "1.168.48",
+		"@trpc/client": "11.18.0",
+		"@trpc/tanstack-react-query": "11.18.0"
 	},
 	"devDependencies": {
 		"@my-monorepo/api": "workspace:*",

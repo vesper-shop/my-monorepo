@@ -13,16 +13,15 @@
 		"lint:fix": "vp lint --fix",
 		"format": "vp fmt",
 		"format:check": "vp fmt --check",
-		"check": "vp check && tsgo --noEmit",
+		"check": "vp check",
 		"test": "vp test --run"
 	},
 	"dependencies": {
-		"@better-auth/prisma-adapter": "1.6.11",
-		"@better-fetch/fetch": "^1.1.21",
+		"@better-auth/prisma-adapter": "1.7.1",
 		"@my-monorepo/db": "workspace:*",
 		"@my-monorepo/env": "workspace:*",
 		"@my-monorepo/utils": "workspace:*",
-		"better-auth": "1.6.11"
+		"better-auth": "1.7.1"
 	},
 	"devDependencies": {
 		"@my-monorepo/tsconfig": "workspace:*"

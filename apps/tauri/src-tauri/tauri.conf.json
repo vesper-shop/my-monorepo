@@ -4,9 +4,9 @@
 	"version": "0.1.0",
 	"identifier": "com.my-monorepo.tauri",
 	"build": {
-		"beforeDevCommand": "vite",
+		"beforeDevCommand": "pnpm frontend:dev",
 		"devUrl": "http://localhost:1420",
-		"beforeBuildCommand": "vite build",
+		"beforeBuildCommand": "pnpm frontend:build",
 		"frontendDist": "../dist"
 	},
 	"app": {

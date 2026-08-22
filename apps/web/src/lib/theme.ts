@@ -11,5 +11,5 @@ export const getThemeServerFn = createServerFn().handler(
 const setThemeValidator = z.enum(["light", "dark", "auto"]);
 
 export const setThemeServerFn = createServerFn()
-	.inputValidator(setThemeValidator)
+	.validator(setThemeValidator)
 	.handler(({ data }) => setCookie(storageKey, data));

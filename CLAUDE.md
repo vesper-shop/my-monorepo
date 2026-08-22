@@ -3,6 +3,7 @@
 ## Project Structure & Module Organization
 - `apps/` hosts the runnable products with their frameworks:
   - `api/`: Bun runtime, Hono HTTP server (`@hono/node-server`), tRPC API layer (uses `@my-monorepo/ai`, `@my-monorepo/auth`, `@my-monorepo/env`, `@my-monorepo/logger`, and `@my-monorepo/utils`). Dev server via `bun --watch`.
+  - `cli/`: Rust command-line application managed through Cargo and exposed through pnpm/Vite+ workspace scripts.
   - `web/`: React + TanStack Router/React Query/React Start, built with Vite (uses `ui`, `i18n`).
   - `tauri/`: Tauri v2 desktop app (Rust core in `apps/tauri/src-tauri`) with a React + Vite frontend (uses `ui`, `i18n`).
 - `packages/` contains shared libraries and their roles:
@@ -19,10 +20,10 @@
 
 ## Build, Test, and Development Commands
 - `pnpm install` installs dependencies (pnpm is the package manager).
-- `pnpm run dev:api|dev:web|dev:tauri` runs a single app via Turborepo.
-- `pnpm run build:web`, `pnpm run build:tauri`, `pnpm run build:ui` build key targets.
+- `pnpm run dev:api|dev:cli|dev:web|dev:tauri` runs a single app via Vite+ task orchestration.
+- `pnpm run build:cli`, `pnpm run build:web`, and `pnpm run build:tauri` build key targets.
 - `pnpm run test` runs all Vitest suites in the workspace; `pnpm run test:coverage` enables coverage.
-- `pnpm run check-types` runs TypeScript checks; `pnpm run lint` runs `oxlint` plus `manypkg check`.
+- `pnpm run check` runs Vite+ type checks; `pnpm run lint` runs `oxlint` plus `manypkg check`.
 - `pnpm run format` / `pnpm run format:check` apply or verify formatting.
 - `pnpm run precommit` is the full gate (format check, lint, types, tests).
 
@@ -35,7 +36,7 @@
 ## Testing Guidelines
 - Tests use Vitest and typically live alongside code as `*.test.ts` (for example, `apps/web/src/app.test.ts`).
 - Prefer focused unit tests for shared packages; app tests can cover integration of `api`, `i18n`, and `theme`.
-- Use `pnpm run test` for full runs or `vitest run` inside a package for targeted runs.
+- Use `pnpm run test` for full runs or `vp test --run` inside a package for targeted runs.
 
 ## Commit & Pull Request Guidelines
 - Commit messages follow Conventional Commits observed in history (`feat: ...`, `fix: ...`).

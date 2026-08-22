@@ -6,11 +6,29 @@ My monorepo used to start everything :-)
 
 The toolchain used here is sourced from the [VoidZero](https://voidzero.dev/about) ecosystem.
 
+- [mise](https://mise.jdx.dev/) - project-level runtime and toolchain version management
 - [pnpm](https://pnpm.io/) - package manager (workspace-native, fast monorepo installs)
+- [Bun](https://bun.sh/) - API runtime and bundler
 - [vite-plus](https://github.com/voidzero-dev/vite-plus) - unified toolchain (`vp` CLI) bundling vite, vitest, rolldown, oxlint, and oxfmt
-- [tsgo](https://github.com/microsoft/typescript-go) - compile ts to js
-- [turbo](https://turborepo.dev/docs/reference/configuration) - monorepo management
-- [typescript](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html) - main programming language
+- [TypeScript](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html) - web and API language
+- [Rust](https://www.rust-lang.org/) - CLI and Tauri core language, with Cargo for builds and tests
+
+## CLI
+
+Run the Rust CLI from the workspace:
+
+```sh
+pnpm dev:cli
+```
+
+Install it into Cargo's binary directory and activate the `my-monorepo` command:
+
+```sh
+pnpm cli:install
+my-monorepo
+```
+
+Remove the installed command with `pnpm cli:uninstall`.
 
 ## TODO List
 
@@ -22,5 +40,4 @@ The toolchain used here is sourced from the [VoidZero](https://voidzero.dev/abou
 
 ## References
 
-- [create-t3-turbo](https://github.com/t3-oss/create-t3-turbo)
 - [midday](https://github.com/midday-ai/midday)

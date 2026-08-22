@@ -9,7 +9,7 @@
 		"./client": "./src/client.ts"
 	},
 	"scripts": {
-		"check": "vp check && tsgo --noEmit",
+		"check": "vp check",
 		"test": "vp test --run"
 	},
 	"dependencies": {
