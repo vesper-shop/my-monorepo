@@ -16,10 +16,10 @@
 		"test:coverage": "vp test --run --coverage"
 	},
 	"dependencies": {
-		"@ai-sdk/openai-compatible": "3.0.34",
+		"@ai-sdk/openai-compatible": "3.0.102",
 		"@my-monorepo/env": "workspace:*",
 		"@my-monorepo/utils": "workspace:*",
-		"ai": "7.0.73"
+		"ai": "7.1.3"
 	},
 	"devDependencies": {
 		"@my-monorepo/tsconfig": "workspace:*"

@@ -17,11 +17,11 @@
 		"test": "vp test --run"
 	},
 	"dependencies": {
-		"@better-auth/prisma-adapter": "1.7.1",
+		"@better-auth/prisma-adapter": "1.7.30",
 		"@my-monorepo/db": "workspace:*",
 		"@my-monorepo/env": "workspace:*",
 		"@my-monorepo/utils": "workspace:*",
-		"better-auth": "1.7.1"
+		"better-auth": "1.7.30"
 	},
 	"devDependencies": {
 		"@my-monorepo/tsconfig": "workspace:*"
